@@ -1,0 +1,25 @@
+#!/bin/zsh
+# Puts Cambar.app in /Applications or removes it.
+set -e
+SOURCE=${CAMBAR_APP:-@APP@}
+DEST=/Applications/Cambar.app
+
+stop() {
+  pkill -x Cambar || return 0
+  while pgrep -x Cambar >/dev/null; do sleep 0.1; done
+}
+
+case "${1:-install}" in
+  install)
+    [[ -d "$SOURCE" ]] || { echo "Cambar.app not found at $SOURCE" >&2; exit 1; }
+    stop
+    rm -rf $DEST
+    cp -R "$SOURCE" $DEST
+    open $DEST
+    echo "Cambar is running. Look for its icon in the menu bar." ;;
+  uninstall)
+    stop
+    rm -rf $DEST
+    echo "Removed $DEST" ;;
+  *) echo "Usage: cambar [install|uninstall]" >&2; exit 1 ;;
+esac
