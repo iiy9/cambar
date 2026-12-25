@@ -2,6 +2,8 @@
 <h1 align="center">Cambar</h1>
 <p align="center"><b>Check your hair. Then join the call.</b></p>
 
+<p align="center"><img src="docs/demo.gif" width="860" alt="Animation: a click opens the camera preview, another click closes it"></p>
+
 Click the icon, see yourself, close it. The camera is on only while the panel is open, and nothing is recorded.
 
 ## Install
@@ -51,9 +53,10 @@ brew uninstall cambar
 
 | File | What it does |
 |---|---|
-| `Sources/main.swift` | The camera and the panel |
 | `Sources/MenuApp.swift` | The menu bar icon, shared by this family |
+| `Sources/Panel.swift` | The camera and the panel |
 | `build.sh` | Build and install |
+| `Tools/demo.sh` | Redraws the animation above, from the real panel and made-up data |
 
 ## More from this family
 

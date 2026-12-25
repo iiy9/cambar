@@ -13,6 +13,8 @@ Open an [issue](https://github.com/iiy9/cambar/issues/new/choose) and include yo
 3. Try your change: open the panel, switch mirroring, close it, and check that the green camera light goes off.
 4. Open a pull request that says what changed and how you tried it.
 
+If the panel looks different, run `./Tools/demo.sh` (needs ffmpeg) and commit the new animation.
+
 For a larger change, open an issue first so we can agree on the approach.
 
 `Sources/MenuApp.swift` is the same file in Portbar, Clipbar and Cambar. If you fix something there, say so in the pull request and it will be copied to the others.
