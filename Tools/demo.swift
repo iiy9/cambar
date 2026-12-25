@@ -19,6 +19,7 @@ struct Person: View {
 }
 
 MainActor.assumeIsolated {
+    renderCard("Cambar", "Check yourself\nbefore the call.")
     model.access = .authorized
     UserDefaults.standard.register(defaults: ["mirrored": true])
     render(size: size, seconds: 8.5, still: 3, to: CommandLine.arguments[1]) { t in

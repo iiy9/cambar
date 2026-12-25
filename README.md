@@ -60,11 +60,11 @@ brew uninstall cambar
 
 ## More from this family
 
-| App | What it does |
-|---|---|
-| [Tuckbar](https://github.com/iiy9/tuckbar) | Hides and groups menu bar icons. No permissions. |
-| [Portbar](https://github.com/iiy9/portbar) | Shows which project is on which port, and stops it. |
-| [Clipbar](https://github.com/iiy9/clipbar) | Remembers the last texts you copied, in memory only. |
+<p align="center">
+  <a href="https://github.com/iiy9/tuckbar"><img src="https://raw.githubusercontent.com/iiy9/tuckbar/main/docs/card.png" width="32%" alt="Tuckbar: hide menu bar icons, or group them behind one"></a>
+  <a href="https://github.com/iiy9/portbar"><img src="https://raw.githubusercontent.com/iiy9/portbar/main/docs/card.png" width="32%" alt="Portbar: see what runs on which port, and stop it"></a>
+  <a href="https://github.com/iiy9/clipbar"><img src="https://raw.githubusercontent.com/iiy9/clipbar/main/docs/card.png" width="32%" alt="Clipbar: find what you copied five copies ago"></a>
+</p>
 
 Too many icons now? Tuckbar puts them behind one.
 
